@@ -199,6 +199,6 @@ App 与 Agent 的界线，他的回答只有一句：
 8. **「别做软件，做生意」是本站标题** ⚪：原话为 “We're not doing code generation. We're doing this creation of businesses for our customers.” 标题取意为本站归纳，不是引语。
 9. **三处英文句在官网逐字稿中不存在**（本页第二次对勘的更正）🟡：初版曾把下面三句标为 🔵 原话，逐条核对编号底本（E01–E127）后，**“You introduce that friction to know that they really like the product.”、“And by taking your ideas and putting them to the test… feedback loop…”、“What is it that's unique about me… makes serious money.” 三句全篇检索不到**（`friction`、`feedback loop`、`unique`、`serious money` 均为 0 命中）。这三句应出自另一份英文转写，本页已降级为 🟡 待核，不再作原话引用；其中第三句支撑的「讲一个只属于你的故事」一步，已在正文标注待核。**若中文稿（猫不白说）中出现对应句，即可据以回改。**
 
-10. **对读建议** ⚪：与第 28 篇 Greg Brockman（野心上限——能力平权之后，差距落在你敢想多大）、第 12 篇吴恩达（执行便宜之后，判断与上下文涨价）、第 16 篇 Aaron Levie（价值在应用层）、第 25 篇 Kavak（采用率近零，改追结果责任）对读；创业一侧可接 [🚀 南开人创业](04_chuangye/README.md) 的「创业 ABC」与「🔬 创业案例分析」。
+10. **对读建议** ⚪：与第 28 篇 Greg Brockman（野心上限——能力平权之后，差距落在你敢想多大）、第 12 篇吴恩达（执行便宜之后，判断与上下文涨价）、第 16 篇 Aaron Levie（价值在应用层）、第 25 篇 Kavak（采用率近零，改追结果责任）对读；创业一侧可接 [🚀 南开人创业](04_chuangye/README.md) 的「创业 ABC」与「🔬 南开人创业案例」。
 
 > ← 返回 [🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)

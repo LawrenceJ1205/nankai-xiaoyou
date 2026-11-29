@@ -268,3 +268,17 @@ body[data-page*="%E5%8D%97%E5%BC%80%E6%8E%8C%E9%97%A8%E4%BA%BA%E5%88%9B%E4%B8%9A
   color:var(--purple)!important;
   font-weight:700!important;
 }
+
+/* ——— 南开人创业案例（原「创业案例分析」）：标题紫色加粗 ———
+   ① 侧栏分组标题：该 folder 的首个子链接 href 唯一，用 :has 精确命中这一项，
+      不动其余 16 个同类 folder>strong（保持 12.5px/400 原样）。
+   ② 专辑首页 H1：vue.css 的 .anchor span 把文字染成墨蓝，补 span 选择器覆盖。 */
+.sidebar li.folder:has(> ul > li > a[href="#/04_chuangye/案例研究/README"]) > strong{
+  color:var(--purple)!important;
+  font-weight:700!important;
+}
+body[data-page*="%E6%A1%88%E4%BE%8B%E7%A0%94%E7%A9%B6/README.md"] .markdown-section h1,
+body[data-page*="%E6%A1%88%E4%BE%8B%E7%A0%94%E7%A9%B6/README.md"] .markdown-section h1 a.anchor span{
+  color:var(--purple)!important;
+  font-weight:700!important;
+}
