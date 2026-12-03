@@ -2,7 +2,7 @@
 
 > 🧭 **导引**：AI 的浪潮不问你准备好没有，只问你跟不跟得上。这里不卖焦虑，只给三样能带走的东西：**一副认知框架**（大咖们怎么想，一节节读下来）、**一把趁手的工具**（开箱即用，拿来就练）、**一条开课入口**（全平台想开课、想听课，都从这里进）。
 >
-> 板块里六扇门，进门各有各的走法：想**问**，去 [🌟 淘知吧](03_xinzhi/taozhi/README.md)（本板块聊吧，配「淘知精选 10 问」）；想**讲**，走 [🎤 小讲堂开课了](03_xinzhi/README.md#小讲堂开课了-)——全平台唯一的开课入口；想**读**，翻 [🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)；想**做**，跟 [🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)；想**用**，进 [🎓 AI 技能培训课](03_xinzhi/AI技能培训课/README.md)——三篇开箱工具教程，外加三门实训课（五天岗位实训＋两门三天场景自学）；想**推演**，看 [🧩 AI 前沿认知推演案例](03_xinzhi/AI前沿认知推演案例/README.md)——把认知推演到真实场景的操作次序与预判。框架在前、工具在手，最后都要落到事上。
+> 板块里六扇门，进门各有各的走法：想**问**，去 [🌟 淘知吧](03_xinzhi/taozhi/README.md)（本板块聊吧，配「淘知精选 10 问」）；想**讲**，走 [🎤 小讲堂开课了](03_xinzhi/README.md#小讲堂开课了-)——全平台唯一的开课入口；想**读**，翻 [🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)；想**做**，跟 [🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)；想**用**，进 [🎓 AI 技能培训课](03_xinzhi/AI技能培训课/README.md)——三篇开箱工具教程，外加三门实训课与一份专题手册（五天岗位实训＋两门三天场景自学＋工具对比与省 Token）；想**推演**，看 [🧩 AI 前沿认知推演案例](03_xinzhi/AI前沿认知推演案例/README.md)——把认知推演到真实场景的操作次序与预判。框架在前、工具在手，最后都要落到事上。
 
 > **一句话定位**：应对 AI 浪潮的系统性“新知框架”——认知前沿 + 工具技能 + 终身学习。**所有人**（不限板块）想开课、想听课，先来这里。
 >
@@ -15,7 +15,7 @@
 | # | 板块 | 内容 |
 |---|---|---|
 | 1 | 🧠 **AI 时代认知前沿** | 哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克核心建议、**Dario Amodei：AI 重写工作的三层价值迁移**、**Linda Hill（哈佛商学院教授）：权力的迁移（Wayfinding 与微型 CEO）**、MIT 学习法、Anthropic 多智能体、Palantir 方法论、红杉 MAD 框架、YC AI 原生公司、**Tibo（OpenAI）：交互的变革**、**Josh Woodward（Google Labs）：全栈高手可能是个「陷阱」**、**吴恩达：AI 正在重新给人的能力定价**、**吴恩达：当写代码快 100 倍，瓶颈会转移到哪里**、**李飞飞：从 ImageNet 到世界模型**、**Allie K. Miller：一小时搭出 AI 第二大脑**、**Aaron Levie（Box）：AI 的价值在应用层**、**Sal Khan（可汗学院）：AI 最大的机会，藏在最无聊的行业**、**Tibo（OpenAI）：AI 的瓶颈在搬家**、**Garry Tan（YC）：掌握你的 Agent 决定权**（[🤖 专辑首页](03_xinzhi/AI前沿认知和方法论/README.md)） |
-| 2 | 🛠️ **AI 工具技能** | Cloud Code / Hermes Agent / Obsidian 等工具教程，另有 Codex 直播带货 3 天自学计划 |
+| 2 | 🛠️ **AI 工具技能** | Cloud Code / Hermes Agent / Obsidian 等工具教程，另有 Codex 直播带货 3 天自学计划与 [DeepSeek Harness vs. WorkBuddy](03_xinzhi/AI技能培训课/DeepSeekHarness·vs·WorkBuddy.md) |
 | 3 | 🎓 **公开课候选导师池** | 校内学者（赵新、李文宇等）+ 校友实践者 + 海外专家（[点击进入](03_xinzhi/公开课导师候选池·新知小讲堂.md)） |
 | 4 | 💬 **淘知精选 10 问** | 每期课程配套 10 问思辨（淘知吧出品）|
 | 5 | 🎤 **小讲堂开课了** ⭐ | **统一开课入口**——任何校友想开课，先来这里发起申请 👉 [**开课申请表（金数据·3 字段）**](https://twpitpbt.jsjform.com/f/bfqrLx) |
@@ -90,11 +90,12 @@
 | Broccoli 创始人 · 商机藏在漏接的电话里 | 学生身份走访 140 位承包商 · 漏接的电话＝流失的线索 · 水管店写出第一行代码 · 首日 3 个预约 vs 单晚最多 2 个 | [→](03_xinzhi/AI前沿认知和方法论/Broccoli创始人·商机藏在漏接的电话里.md) |
 | Garry Tan（YC） · 掌握你的 Agent 决定权 | 个人 AI 成操作系统 · Stray Light 公司大脑 · 五个国王 · 能力民主化入口寡头化 · 最终决定权 | [→](03_xinzhi/AI前沿认知和方法论/超级猫不白说·掌握你的Agent决定权.md) |
 | 🎓 **生物制药行业 FDE 岗位 · 一周培训** | 五天五份可检查交付物 · 三条制药版不漂移约束 | [→](03_xinzhi/AI技能培训课/生物制药FDE岗位一周培训.md) |
-| 🎓 **Grok Bot 跨境电商 3 天自学指南** 🆕 | 三天三份可检查交付物 · 贯穿三天的省钱自查与停止规则 | [→](03_xinzhi/AI技能培训课/GrokBot·跨境电商3天自学指南.md) |
+| 🎓 **Grok Bot 跨境电商 3 天自学指南** | 三天三份可检查交付物 · 贯穿三天的省钱自查与停止规则 | [→](03_xinzhi/AI技能培训课/GrokBot·跨境电商3天自学指南.md) |
 | 🛠️ Cloud Code 教程 | AI 技能培训课 #1 | [→](03_xinzhi/AI技能培训课/Cloud_Code.md) |
 | 🛠️ Hermes Agent 教程 | AI 技能培训课 #2 | [→](03_xinzhi/AI技能培训课/Hermes_Agent.md) |
 | 🛠️ Obsidian 教程 | AI 技能培训课 #3 | [→](03_xinzhi/AI技能培训课/Obsidian.md) |
 | 🚀 Codex 直播带货 3 天自学计划 | AI 技能培训课 #4 | [→](03_xinzhi/AI技能培训课/Codex.md) |
+| 🧭 DeepSeek Harness vs. WorkBuddy 🆕 | 工具对比·开发者／办公向手册 · 三套省 Token 提示词模板 | [→](03_xinzhi/AI技能培训课/DeepSeekHarness·vs·WorkBuddy.md) |
 
 ---
 

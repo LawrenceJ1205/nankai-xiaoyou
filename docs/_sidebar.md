@@ -213,7 +213,8 @@
       - [Cloud Code教程](03_xinzhi/AI技能培训课/Cloud_Code.md)
       - [Hermes Agent教程](03_xinzhi/AI技能培训课/Hermes_Agent.md)
       - [Obsidian教程](03_xinzhi/AI技能培训课/Obsidian.md)
-      - [Codex 直播带货 3 天自学计划](03_xinzhi/AI技能培训课/Codex.md) 🆕
+      - [Codex 直播带货 3 天自学计划](03_xinzhi/AI技能培训课/Codex.md)
+      - [DeepSeek Harness vs. WorkBuddy](03_xinzhi/AI技能培训课/DeepSeekHarness·vs·WorkBuddy.md) 🆕
     - [💡 高阶商业认知](03_xinzhi/高阶商业认知/README.md)
       - [光，不渡闭眼人 · 不无偿启蒙（配案例版）｜作者 Kevin Chu](03_xinzhi/高阶商业认知/光不渡闭眼人·不无偿启蒙（配案例版）.md)
       - [黄仁勋脱困谈判 · 4BC 选择力推演（配案例版）](03_xinzhi/高阶商业认知/黄仁勋脱困谈判·4BC选择力推演（配案例版）.md)
