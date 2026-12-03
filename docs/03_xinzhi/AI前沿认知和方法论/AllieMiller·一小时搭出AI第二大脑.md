@@ -269,4 +269,4 @@
 
 ---
 
-> ← 返回 [🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)　｜　相关：[MIT NotebookLM 学习法](03_xinzhi/AI前沿认知和方法论/MIT_NotebookLM.md)（怎么用 AI 学一门课）　[吴恩达：AI 正在重新给人的能力定价](03_xinzhi/AI前沿认知和方法论/吴恩达·AI重新给人定价.md)（认知卸载：外包思考的风险）　[🛠️ AI Skill 工具箱](03_xinzhi/AI_Skill工具箱/Cloud_Code.md)（动手部分）
+> ← 返回 [🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)　｜　相关：[MIT NotebookLM 学习法](03_xinzhi/AI前沿认知和方法论/MIT_NotebookLM.md)（怎么用 AI 学一门课）　[吴恩达：AI 正在重新给人的能力定价](03_xinzhi/AI前沿认知和方法论/吴恩达·AI重新给人定价.md)（认知卸载：外包思考的风险）　[🛠️ AI 技能培训课](03_xinzhi/AI技能培训课/Cloud_Code.md)（动手部分）

@@ -1,6 +1,6 @@
 # 🤖 AI 前沿认知和方法论
 
-> **一句话定位**：把全球一线 AI 领袖与顶级机构（哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克、Dario Amodei、MIT、Anthropic、Palantir、红杉资本、YC、Tibo Sottiaux、Josh Woodward、吴恩达、Allie K. Miller、Aaron Levie、Andy Jassy、Kavak、Decagon、Grepr、YC 的 Chaubard、软银孙正义、Google Research 的马蒂亚斯、Paul Graham 与 Replit 的 Amjad Masad、Broccoli 的 AJ Jain 与 Aditya Ketkar、YC 的 Garry Tan、科技播客主持人 Dwarkesh Patel）的公开演讲与公开文章，整理成南开人**可以直接抄作业**的认知底稿。**先建认知框架，再学工具技能**——动手部分见隔壁 [🛠️ AI Skill 工具箱](03_xinzhi/AI_Skill工具箱/Cloud_Code.md)。
+> **一句话定位**：把全球一线 AI 领袖与顶级机构（哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克、Dario Amodei、MIT、Anthropic、Palantir、红杉资本、YC、Tibo Sottiaux、Josh Woodward、吴恩达、Allie K. Miller、Aaron Levie、Andy Jassy、Kavak、Decagon、Grepr、YC 的 Chaubard、软银孙正义、Google Research 的马蒂亚斯、Paul Graham 与 Replit 的 Amjad Masad、Broccoli 的 AJ Jain 与 Aditya Ketkar、YC 的 Garry Tan、科技播客主持人 Dwarkesh Patel）的公开演讲与公开文章，整理成南开人**可以直接抄作业**的认知底稿。**先建认知框架，再学工具技能**——动手部分见隔壁 [🛠️ AI 技能培训课](03_xinzhi/AI技能培训课/Cloud_Code.md)。
 
 ## 📖 AI 前沿认知导读
 
@@ -78,8 +78,8 @@ AI 内容排山倒海：模型月月换代，访谈一天几场，观点转眼�
 - **想看清「未来企业还按岗位招人吗」**：读第 33 篇马蒂亚斯（Google 副总裁、Google Research 负责人，与未来学家博韦尔对谈）——他把未来人才规则压成五条相互连接的变化：专业能力从岗位中释放、组织能力向个体扩散、智能从独立工具变基础设施、人才价值从完成任务转向负责结果、竞争优势从执行转向价值判断；「环境智能」是他的原词（技术足够好，人们反而不再注意它的存在）；尼日利亚洪水预测案例回答的是同一件事——预测是技术能力，按预测改变行动才是价值。⚠️ 本页为公众号转述稿照录，引语不得当逐字原话；「岗位失重」等框架语属转述作者，对勘见文末编者注。它与第 12 篇吴恩达（判断涨价）、第 24 篇贾西（执行便宜判断昂贵）、第 32 篇孙正义（押注智能生态）对读。
 - **想守住「别让 AI 替你做最后决定」的那道权**：读第 38 篇 Garry Tan（《The Builders》访谈的公众号转述照录）——个人 AI 正在变成新操作系统，Stray Light 把 YC 全部创始人上下文变成可调用的「公司大脑」，每年 10–20 万美元 token 是今天的门槛；「五个国王」与「能力民主化、入口寡头化」提醒你：能创造产品不等于能触达客户，最稀缺的是始终握在自己手里的最终决定权。它与第 20 篇《新的收费站》（选择权易主）、第 34 篇《自驾驶公司》（token 按 ROI）对读。
 - **想看清「消失的十年：时间正在被 AI 重新定价」**：读第 39 篇超级创新者《消失的十年》（Dwarkesh Patel 关于 AI 自我进化的推演，公众号转述稿照录、千问四段评论按原文照录未删改）——三种时间压缩：**RSI 递归自我改进压缩技术进步时间**（AI 编程率先攻克「能改变所有工作的工作」）、**持续学习与样本效率压缩经验积累时间**（一个人只有一次人生，AI 却可能同时拥有 100 万种人生）、**按需组织智能压缩企业成长周期**（买一个只存在两周的部门）。阿姆达尔定律说明瓶颈的最后一公里最贵：99% 自动化时剩下 1% 拥有不成比例的影响力。⚠️ 文中 2027/2029 时间表、Anthropic 26%、日耗 2 万美元 token 等均为底本所述、未逐条对勘一手；千问评论中的论文与数据同样未经核验。它与第 18 篇 Tibo（递归自我改进最现实的形态）、第 24 篇贾西（执行便宜判断昂贵）、第 20 篇新的收费站（选择权与定价权）对读。
-- **想动手**：读完来 [🛠️ AI Skill 工具箱](03_xinzhi/AI_Skill工具箱/Cloud_Code.md)，Cloud Code / Hermes Agent / Obsidian / Codex 四个工具都有开箱即用教程。
+- **想动手**：读完来 [🛠️ AI 技能培训课](03_xinzhi/AI技能培训课/Cloud_Code.md)，Cloud Code / Hermes Agent / Obsidian / Codex 四个工具都有开箱即用教程。
 
 ---
 
-> ← 返回 [📚 新知小讲堂](03_xinzhi/README.md)　｜　相关：[🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)　[🛠️ AI Skill 工具箱](03_xinzhi/AI_Skill工具箱/Cloud_Code.md)　[🌱 个人成长方法论](07_yunneng/个人成长方法论/README.md)　[🌟 淘知吧](03_xinzhi/taozhi/README.md)
+> ← 返回 [📚 新知小讲堂](03_xinzhi/README.md)　｜　相关：[🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)　[🛠️ AI 技能培训课](03_xinzhi/AI技能培训课/Cloud_Code.md)　[🌱 个人成长方法论](07_yunneng/个人成长方法论/README.md)　[🌟 淘知吧](03_xinzhi/taozhi/README.md)

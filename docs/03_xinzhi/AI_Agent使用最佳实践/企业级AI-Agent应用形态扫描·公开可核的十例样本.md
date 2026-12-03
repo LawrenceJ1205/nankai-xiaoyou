@@ -74,7 +74,7 @@
 
 - **同型扫描**：[各地怎么用 AI 智能体：两周城市实践扫描（天津适配视角）](03_xinzhi/AI_Agent使用最佳实践/各地怎么用AI智能体·两周城市实践扫描.md)——那篇按城市列「事件 → 创新点 → 天津落地价值」，本页按**应用形态**分组，两篇可对照读。
 - **不重复**：商汤「小浣熊」已在 [清华系上市公司怎么用 AI 智能体：兄弟高校对照样本](03_xinzhi/AI_Agent使用最佳实践/清华系上市公司怎么用AI智能体·兄弟高校对照样本.md) 作为商汤「三个一」提及，本页只补它在现场展示中的具体任务形态，不重复企业背景。
-- **一手做法**：[OpenAI](03_xinzhi/AI_Agent使用最佳实践/OpenAI内部怎么用AI·Tibo访谈.md)／[Anthropic](03_xinzhi/AI_Agent使用最佳实践/Anthropic内部怎么用AI·当AI开始建造自己.md)／[麦肯锡](03_xinzhi/AI_Agent使用最佳实践/麦肯锡内部怎么用AI·4万人与2.5万个Agent.md)／[Kavak](03_xinzhi/AI_Agent使用最佳实践/Kavak内部怎么用AI·一家由Agent运营的公司.md)；**工具安装与命令操作**去 [🛠️ AI Skill 工具箱](03_xinzhi/AI_Skill工具箱/Cloud_Code.md)。
+- **一手做法**：[OpenAI](03_xinzhi/AI_Agent使用最佳实践/OpenAI内部怎么用AI·Tibo访谈.md)／[Anthropic](03_xinzhi/AI_Agent使用最佳实践/Anthropic内部怎么用AI·当AI开始建造自己.md)／[麦肯锡](03_xinzhi/AI_Agent使用最佳实践/麦肯锡内部怎么用AI·4万人与2.5万个Agent.md)／[Kavak](03_xinzhi/AI_Agent使用最佳实践/Kavak内部怎么用AI·一家由Agent运营的公司.md)；**工具安装与命令操作**去 [🛠️ AI 技能培训课](03_xinzhi/AI技能培训课/Cloud_Code.md)。
 
 ---
 

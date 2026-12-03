@@ -2,7 +2,7 @@
 
 > 🧭 **导引**：AI 的浪潮不问你准备好没有，只问你跟不跟得上。这里不卖焦虑，只给三样能带走的东西：**一副认知框架**（大咖们怎么想，一节节读下来）、**一把趁手的工具**（开箱即用，拿来就练）、**一条开课入口**（全平台想开课、想听课，都从这里进）。
 >
-> 板块里六扇门，进门各有各的走法：想**问**，去 [🌟 淘知吧](03_xinzhi/taozhi/README.md)（本板块聊吧，配「淘知精选 10 问」）；想**讲**，走 [🎤 小讲堂开课了](03_xinzhi/README.md#小讲堂开课了-)——全平台唯一的开课入口；想**读**，翻 [🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)；想**做**，跟 [🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)；想**用**，取 [🛠️ AI Skill 工具箱](03_xinzhi/AI_Skill工具箱/Cloud_Code.md) 里的开箱教程；想**推演**，看 [🧩 AI 前沿认知推演案例](03_xinzhi/AI前沿认知推演案例/README.md)——把认知推演到真实场景的操作次序与预判。框架在前、工具在手，最后都要落到事上。
+> 板块里六扇门，进门各有各的走法：想**问**，去 [🌟 淘知吧](03_xinzhi/taozhi/README.md)（本板块聊吧，配「淘知精选 10 问」）；想**讲**，走 [🎤 小讲堂开课了](03_xinzhi/README.md#小讲堂开课了-)——全平台唯一的开课入口；想**读**，翻 [🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)；想**做**，跟 [🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)；想**用**，进 [🎓 AI 技能培训课](03_xinzhi/AI技能培训课/README.md)——四篇开箱工具教程，外加一门完整的五天岗位实训课；想**推演**，看 [🧩 AI 前沿认知推演案例](03_xinzhi/AI前沿认知推演案例/README.md)——把认知推演到真实场景的操作次序与预判。框架在前、工具在手，最后都要落到事上。
 
 > **一句话定位**：应对 AI 浪潮的系统性“新知框架”——认知前沿 + 工具技能 + 终身学习。**所有人**（不限板块）想开课、想听课，先来这里。
 >
@@ -89,10 +89,11 @@
 | Grepr CEO · AI 会写代码但还不会跑系统 | 可观测性花 5–20% 基建预算买的是可靠性 · 生产代码 10–20 倍 · 差距放大 10 倍 · 语法 vs 语义 | [→](03_xinzhi/AI前沿认知和方法论/GreprCEO·AI会写代码但还不会跑系统.md) |
 | Broccoli 创始人 · 商机藏在漏接的电话里 | 学生身份走访 140 位承包商 · 漏接的电话＝流失的线索 · 水管店写出第一行代码 · 首日 3 个预约 vs 单晚最多 2 个 | [→](03_xinzhi/AI前沿认知和方法论/Broccoli创始人·商机藏在漏接的电话里.md) |
 | Garry Tan（YC） · 掌握你的 Agent 决定权 | 个人 AI 成操作系统 · Stray Light 公司大脑 · 五个国王 · 能力民主化入口寡头化 · 最终决定权 | [→](03_xinzhi/AI前沿认知和方法论/超级猫不白说·掌握你的Agent决定权.md) |
-| 🛠️ Cloud Code 教程 | AI Skill 工具箱 #1 | [→](03_xinzhi/AI_Skill工具箱/Cloud_Code.md) |
-| 🛠️ Hermes Agent 教程 | AI Skill 工具箱 #2 | [→](03_xinzhi/AI_Skill工具箱/Hermes_Agent.md) |
-| 🛠️ Obsidian 教程 | AI Skill 工具箱 #3 | [→](03_xinzhi/AI_Skill工具箱/Obsidian.md) |
-| 🛠️ Codex 教程 | AI Skill 工具箱 #4 | [→](03_xinzhi/AI_Skill工具箱/Codex.md) |
+| 🎓 **生物制药行业 FDE 岗位 · 一周培训** 🆕 | 五天五份可检查交付物 · 三条制药版不漂移约束 | [→](03_xinzhi/AI技能培训课/生物制药FDE岗位一周培训.md) |
+| 🛠️ Cloud Code 教程 | AI 技能培训课 #1 | [→](03_xinzhi/AI技能培训课/Cloud_Code.md) |
+| 🛠️ Hermes Agent 教程 | AI 技能培训课 #2 | [→](03_xinzhi/AI技能培训课/Hermes_Agent.md) |
+| 🛠️ Obsidian 教程 | AI 技能培训课 #3 | [→](03_xinzhi/AI技能培训课/Obsidian.md) |
+| 🛠️ Codex 教程 | AI 技能培训课 #4 | [→](03_xinzhi/AI技能培训课/Codex.md) |
 
 ---
 

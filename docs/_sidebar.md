@@ -207,11 +207,12 @@
       - [北大系上市公司怎么用 AI 智能体：兄弟高校对照样本](03_xinzhi/AI_Agent使用最佳实践/北大系上市公司怎么用AI智能体·兄弟高校对照样本.md)
       - [企业级 AI Agent 应用形态扫描：公开可核的十例样本](03_xinzhi/AI_Agent使用最佳实践/企业级AI-Agent应用形态扫描·公开可核的十例样本.md)
       - [贵州安顺文旅小程序：用 AI 把八份资料做成可点击的城 🆕](03_xinzhi/AI_Agent使用最佳实践/贵州安顺文旅小程序·用AI把八份资料做成可点击原型.md)
-    - **🛠️ AI Skill工具箱**
-      - [Cloud Code教程](03_xinzhi/AI_Skill工具箱/Cloud_Code.md)
-      - [Hermes Agent教程](03_xinzhi/AI_Skill工具箱/Hermes_Agent.md)
-      - [Obsidian教程](03_xinzhi/AI_Skill工具箱/Obsidian.md)
-      - [Codex教程](03_xinzhi/AI_Skill工具箱/Codex.md)
+    - [🎓 AI 技能培训课](03_xinzhi/AI技能培训课/README.md) 🆕
+      - [生物制药行业 FDE 岗位 · 一周培训](03_xinzhi/AI技能培训课/生物制药FDE岗位一周培训.md) 🆕
+      - [Cloud Code教程](03_xinzhi/AI技能培训课/Cloud_Code.md)
+      - [Hermes Agent教程](03_xinzhi/AI技能培训课/Hermes_Agent.md)
+      - [Obsidian教程](03_xinzhi/AI技能培训课/Obsidian.md)
+      - [Codex教程](03_xinzhi/AI技能培训课/Codex.md)
     - [💡 高阶商业认知](03_xinzhi/高阶商业认知/README.md)
       - [光，不渡闭眼人 · 不无偿启蒙（配案例版）｜作者 Kevin Chu](03_xinzhi/高阶商业认知/光不渡闭眼人·不无偿启蒙（配案例版）.md)
       - [黄仁勋脱困谈判 · 4BC 选择力推演（配案例版）](03_xinzhi/高阶商业认知/黄仁勋脱困谈判·4BC选择力推演（配案例版）.md)
@@ -319,8 +320,6 @@
       - [Tim Ferriss：如何增加运气的面积](07_yunneng/个人成长方法论/TimFerriss·如何增加运气的面积.md) 🆕
       - [Kevin Chu：“不要脸”是门票，给出去才是活法](07_yunneng/个人成长方法论/KevinChu·不要脸是门票给出去才是活法.md)
       - [巴菲特 · 芒格对在校生的寄语](07_yunneng/个人成长方法论/巴菲特芒格·对在校生寄语.md) 🆕
-    - [🎓 小友培训](07_yunneng/小友培训/README.md) 🆕
-      - [生物制药行业 FDE 岗位 · 一周培训](07_yunneng/小友培训/生物制药FDE岗位一周培训.md) 🆕
     - **🧩 可供练手案例（两个畅想 ＋ 三则案例）**🆕
       - [🏠 栏目首页](07_yunneng/天津项目/README.md)
       - [🚢 畅想一 · 去天津跑单：五个 AI 场景](07_yunneng/天津项目/畅想一·去天津跑单·五个AI场景.md)

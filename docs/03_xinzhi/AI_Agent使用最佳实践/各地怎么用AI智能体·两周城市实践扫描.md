@@ -220,4 +220,4 @@
 
 ---
 
-> ← 返回 [🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)　｜　相关：[🧩 AI 前沿认知推演案例](03_xinzhi/AI前沿认知推演案例/README.md)（本页讲各地已做什么，那边讲推演）　[🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)　[🛠️ AI Skill 工具箱](03_xinzhi/AI_Skill工具箱/Cloud_Code.md)
+> ← 返回 [🧭 AI Agent 使用最佳实践](03_xinzhi/AI_Agent使用最佳实践/README.md)　｜　相关：[🧩 AI 前沿认知推演案例](03_xinzhi/AI前沿认知推演案例/README.md)（本页讲各地已做什么，那边讲推演）　[🤖 AI 前沿认知和方法论](03_xinzhi/AI前沿认知和方法论/README.md)　[🛠️ AI 技能培训课](03_xinzhi/AI技能培训课/Cloud_Code.md)
