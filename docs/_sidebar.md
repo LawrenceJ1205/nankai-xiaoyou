@@ -208,7 +208,8 @@
       - [企业级 AI Agent 应用形态扫描：公开可核的十例样本](03_xinzhi/AI_Agent使用最佳实践/企业级AI-Agent应用形态扫描·公开可核的十例样本.md)
       - [贵州安顺文旅小程序：用 AI 把八份资料做成可点击的城 🆕](03_xinzhi/AI_Agent使用最佳实践/贵州安顺文旅小程序·用AI把八份资料做成可点击原型.md)
     - [🎓 AI 技能培训课](03_xinzhi/AI技能培训课/README.md) 🆕
-      - [生物制药行业 FDE 岗位 · 一周培训](03_xinzhi/AI技能培训课/生物制药FDE岗位一周培训.md) 🆕
+      - [生物制药行业 FDE 岗位 · 一周培训](03_xinzhi/AI技能培训课/生物制药FDE岗位一周培训.md)
+      - [Grok Bot 跨境电商 3 天自学指南](03_xinzhi/AI技能培训课/GrokBot·跨境电商3天自学指南.md) 🆕
       - [Cloud Code教程](03_xinzhi/AI技能培训课/Cloud_Code.md)
       - [Hermes Agent教程](03_xinzhi/AI技能培训课/Hermes_Agent.md)
       - [Obsidian教程](03_xinzhi/AI技能培训课/Obsidian.md)
