@@ -2,6 +2,86 @@
 
 > **一句话定位**：把全球一线 AI 领袖与顶级机构（哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克、Dario Amodei、MIT、Anthropic、Palantir、红杉资本、YC、Tibo Sottiaux、Josh Woodward、吴恩达、Allie K. Miller、Aaron Levie、Andy Jassy、Kavak、Decagon、Grepr、YC 的 Chaubard、软银孙正义、Google Research 的马蒂亚斯、Paul Graham 与 Replit 的 Amjad Masad、Broccoli 的 AJ Jain 与 Aditya Ketkar、YC 的 Garry Tan、科技播客主持人 Dwarkesh Patel、Instagram 负责人 Adam Mosseri）的公开演讲与公开文章，整理成南开人**可以直接抄作业**的认知底稿。**先建认知框架，再学工具技能**——动手部分见隔壁 [🛠️ AI 技能培训课](03_xinzhi/AI技能培训课/Cloud_Code.md)。
 
+## 📖 怎么找：四种读法
+
+> 40 篇不必从头读。说出你的问题、要拍的板、想借走的东西，或公司走到哪一步——四张表各把 40 篇完整排一遍，篇号可直接点开，与左侧目录一致。同一篇会在不同表里再次出现，这是刻意的：四种读法不是四选一。
+
+### 一、按「此刻的症状／问题」找（8 组）
+
+| 组 | 篇号 | 篇名 | 能拿走什么 |
+|---|---|---|---|
+| A1｜我用了 AI，但没效果／采用率上不去（6 篇） | [25](03_xinzhi/AI前沿认知和方法论/Kavak创始人篇·一年零增长换四倍.md) | Kavak：一年零增长换四倍 | 采用率趋零时别追采纳率，改让 agent 对最痛流程的结果负责 |
+|  | [13](03_xinzhi/AI前沿认知和方法论/吴恩达·瓶颈转移到哪里.md) | 吴恩达：瓶颈转移到哪里 | 百花齐放只出点状效率，要配一个有权重画整条流程的人 |
+|  | [21](03_xinzhi/AI前沿认知和方法论/Canva·底层重构·把AI塞进业务之后.md) | Canva：把 AI 塞进业务之后 | 重做的不是功能是整套操作系统，天花板是数据结构债务 |
+|  | [16](03_xinzhi/AI前沿认知和方法论/AaronLevie·AI的价值在应用层.md) | Aaron Levie：价值在应用层 | 防 workslop，记录自家 Agent 要强 10–20 点且能 go headless |
+|  | [7](03_xinzhi/AI前沿认知和方法论/YC_AI_yuansheng.md) | YC：AI 原生公司 | 「旧系统加 AI」不是原生，要从第一天改价值主张与组织 |
+|  | [27](03_xinzhi/AI前沿认知和方法论/GreprCEO·AI会写代码但还不会跑系统.md) | Grepr CEO：会写代码不会跑系统 | 评审从读代码改成验行为，生产代码 10–20 倍但运维比编码难 |
+| A2｜我怕被替代／我的能力还值钱吗（6 篇） | [8](03_xinzhi/AI前沿认知和方法论/Dario·AI重写工作的三层价值迁移.md) | Dario：三层价值迁移 | 把「被替代」拆成能力／公司／产业／个人四层，逐层对号 |
+|  | [12](03_xinzhi/AI前沿认知和方法论/吴恩达·AI重新给人定价.md) | 吴恩达：AI 重新给人定价 | 判断、经验、上下文集体涨价；认知卸载是最隐蔽的风险 |
+|  | [1](03_xinzhi/AI前沿认知和方法论/AI_shidai_shengcun.md) | AI 时代生存指南 | 从学什么转到如何学，从执行者转到判断者 |
+|  | [33](03_xinzhi/AI前沿认知和方法论/马蒂亚斯·未来企业需要什么样的人才.md) | 马蒂亚斯：未来企业需要什么人才 | 专业能力从岗位释放，价值从完成任务转向负责结果 |
+|  | [24](03_xinzhi/AI前沿认知和方法论/AndyJassy·成功的负债.md) | 贾西：成功变成负债 | 最危险的是「高效地过时」；执行便宜、判断昂贵 |
+|  | [36](03_xinzhi/AI前沿认知和方法论/哈萨比斯·太懂技术反而错过机会.md) | 哈萨比斯：太懂技术反而错过机会 | 技术领先不等于产品领先；AI 越强，判断越贵 |
+| A3｜我想创业／不知道从哪切入（7 篇） | [17](03_xinzhi/AI前沿认知和方法论/SalKhan·AI机会藏在最无聊的行业.md) | Sal Khan：机会藏在最无聊的行业 | 别去所有人都去的地方，技术资产变便宜、业务资产变贵 |
+|  | [28](03_xinzhi/AI前沿认知和方法论/GregBrockman·野心的上限是创业者的天花板.md) | Brockman：野心上限 | 自动化前先手工做对 3–5 遍；别在模型今天的缺陷上建公司 |
+|  | [37](03_xinzhi/AI前沿认知和方法论/Broccoli创始人·商机藏在漏接的电话里.md) | Broccoli：商机藏在漏接的电话里 | 两个月走访约 140 位承包商，从最窄切口做起 |
+|  | [31](03_xinzhi/AI前沿认知和方法论/Chaubard·创业最大的两个陷阱.md) | Chaubard：创业最大的两个陷阱 | 原创性不等于客户价值，MIT 式与斯坦福式两条路径 |
+|  | [35](03_xinzhi/AI前沿认知和方法论/Chaubard·博士创业十个习惯.md) | Chaubard：博士创业十个习惯 | AI 公司先人肉闭环再花算力，别用模型证明商店早知道的事 |
+|  | [22](03_xinzhi/AI前沿认知和方法论/AI时代·很多商业常识失效了.md) | a16z：商业常识失效了 | 更多赛道更少赢家、验证延迟、TAM 看任务预算 |
+|  | [29](03_xinzhi/AI前沿认知和方法论/AntonOsika·别做软件做生意.md) | Anton Osika：别做软件做生意 | 能写代码之后，难的是把它做成一门生意 |
+| A4｜我要采购／怕签错合同／怕被锁死（5 篇） | [5](03_xinzhi/AI前沿认知和方法论/Hongshan_jieguo.md) | 红杉：结果即服务 | 每花 1 美元买软件要花 6 美元请人操作，判断力才是战场 |
+|  | [6](03_xinzhi/AI前沿认知和方法论/Hongshan_MAD.md) | 红杉：MAD 框架 | 别在模型今天的缺陷上建护城河，那只是下次升级前的脚手架 |
+|  | [20](03_xinzhi/AI前沿认知和方法论/新的收费站·AI重新定价商业世界.md) | 新的收费站 | 谁付钱、谁拥有数据、谁控制决策——选择权易主的七个判断 |
+|  | [34](03_xinzhi/AI前沿认知和方法论/PaulGraham×AmjadMasad·自驾驶公司.md) | PG × Amjad：自驾驶公司 | token 按 ROI 不按人头配给，一万个 agent 上不了 MacBook |
+|  | [38](03_xinzhi/AI前沿认知和方法论/超级猫不白说·掌握你的Agent决定权.md) | 掌握你的 Agent 决定权 | 能创造产品不等于能触达客户，守住最终决定权 |
+| A5｜我的数据／流程／系统一团糟（5 篇） | [4](03_xinzhi/AI前沿认知和方法论/Palantir.md) | Palantir 方法论全拆解 | 用本体论把订单、客户、资产映射成可执行的业务对象，再做决策系统 |
+|  | [26](03_xinzhi/AI前沿认知和方法论/Decagon·企业AI真正落地时买的不是模型.md) | Decagon：买的不是模型 | 遵循业务流程的 agent，玻璃箱而非黑箱；FDE 是桥不是家 |
+|  | [3](03_xinzhi/AI前沿认知和方法论/Anthropic.md) | Anthropic：多智能体协作 | 异构网络＋线束架构，通信量降 83%、验收准确率升到 94% |
+|  | [19](03_xinzhi/AI前沿认知和方法论/钛动科技·能自主经营关系的AI.md) | 能自主经营关系的 AI | 决策路径本身成为资产；报表另一面同时照录 |
+|  | [11](03_xinzhi/AI前沿认知和方法论/JoshWoodward·全栈高手可能是个陷阱.md) | Josh Woodward：全栈高手陷阱 | Almost Possible 清单盯技术边界，敢试也要敢停 |
+| A6｜我想给自己搭一套 AI 系统／学得更快（5 篇） | [15](03_xinzhi/AI前沿认知和方法论/AllieMiller·一小时搭出AI第二大脑.md) | Allie Miller：AI 第二大脑 | 先建三份文档再搭工作流；换工具能带走的是文件系统的知识 |
+|  | [2](03_xinzhi/AI前沿认知和方法论/MIT_NotebookLM.md) | MIT NotebookLM 学习法 | 三问法：问共识、问争议、问能区分深度理解与死记的问题 |
+|  | [40](03_xinzhi/AI前沿认知和方法论/Mosseri·Instagram总裁未来的本金.md) | Mosseri：未来的本金 | 智能／能力／组织／信任／战略五种本金，越用越值钱 |
+|  | [32](03_xinzhi/AI前沿认知和方法论/孙正义·对使用AI的思考与实践.md) | 孙正义：对使用 AI 的思考 | 每天约三小时当思想伙伴；长期坚持方向，方案每天改 |
+|  | [39](03_xinzhi/AI前沿认知和方法论/超级创新者·消失的十年.md) | 消失的十年 | 三种时间压缩；99% 自动化后剩下 1% 拥有不成比例的影响力 |
+| A7｜我在带孩子／学生，或在选专业（3 篇） | [23](03_xinzhi/AI前沿认知和方法论/A16Z投资的AI学校·HAA七个信号.md) | HAA 七个信号 | 不发文凭、无考试，录取只看 Proof of Work |
+|  | [30](03_xinzhi/AI前沿认知和方法论/中美高校·AI进课表与学位目录.md) | 中美高校：AI 进课表与学位目录 | 课表与学位目录的官方事实，只列事实不作评论 |
+|  | [14](03_xinzhi/AI前沿认知和方法论/李飞飞·从ImageNet到世界模型.md) | 李飞飞：从 ImageNet 到世界模型 | 语言模型只是开始，真正的智能要能理解物理世界 |
+| A8｜我想押方向／做投资判断／看懂大势（3 篇） | [18](03_xinzhi/AI前沿认知和方法论/Tibo·AI的瓶颈迁移.md) | Tibo：瓶颈在搬家 | 使用差大过信息差，最现实的递归自我改进是改造自己的工厂 |
+|  | [10](03_xinzhi/AI前沿认知和方法论/Tibo·交互的变革.md) | Tibo：交互的变革 | 分发从抢点击变成争调用，护城河可能只是脚手架 |
+|  | [9](03_xinzhi/AI前沿认知和方法论/LindaHill·权力的迁移与AI时代的领导力.md) | Linda Hill：权力的迁移 | Wayfinding 替代 Pathfinding，权力从职位迁往连接与决策权设计 |
+
+### 二、按「要拍的板」找（7 组）
+
+- **B1｜要不要下场创业／做什么方向**（7 篇）：[17](03_xinzhi/AI前沿认知和方法论/SalKhan·AI机会藏在最无聊的行业.md) Sal Khan、[28](03_xinzhi/AI前沿认知和方法论/GregBrockman·野心的上限是创业者的天花板.md) Brockman、[37](03_xinzhi/AI前沿认知和方法论/Broccoli创始人·商机藏在漏接的电话里.md) Broccoli、[31](03_xinzhi/AI前沿认知和方法论/Chaubard·创业最大的两个陷阱.md) Chaubard 两陷阱、[35](03_xinzhi/AI前沿认知和方法论/Chaubard·博士创业十个习惯.md) Chaubard 十戒、[22](03_xinzhi/AI前沿认知和方法论/AI时代·很多商业常识失效了.md) a16z、[29](03_xinzhi/AI前沿认知和方法论/AntonOsika·别做软件做生意.md) Anton
+- **B2｜要不要采购／部署／签合同**（6 篇）：[5](03_xinzhi/AI前沿认知和方法论/Hongshan_jieguo.md) 红杉 RaaS、[6](03_xinzhi/AI前沿认知和方法论/Hongshan_MAD.md) 红杉 MAD、[13](03_xinzhi/AI前沿认知和方法论/吴恩达·瓶颈转移到哪里.md) 吴恩达瓶颈、[20](03_xinzhi/AI前沿认知和方法论/新的收费站·AI重新定价商业世界.md) 新的收费站、[26](03_xinzhi/AI前沿认知和方法论/Decagon·企业AI真正落地时买的不是模型.md) Decagon、[4](03_xinzhi/AI前沿认知和方法论/Palantir.md) Palantir
+- **B3｜要不要重组团队／岗位怎么调**（6 篇）：[9](03_xinzhi/AI前沿认知和方法论/LindaHill·权力的迁移与AI时代的领导力.md) Linda Hill、[11](03_xinzhi/AI前沿认知和方法论/JoshWoodward·全栈高手可能是个陷阱.md) Josh Woodward、[24](03_xinzhi/AI前沿认知和方法论/AndyJassy·成功的负债.md) 贾西、[25](03_xinzhi/AI前沿认知和方法论/Kavak创始人篇·一年零增长换四倍.md) Kavak、[33](03_xinzhi/AI前沿认知和方法论/马蒂亚斯·未来企业需要什么样的人才.md) 马蒂亚斯、[7](03_xinzhi/AI前沿认知和方法论/YC_AI_yuansheng.md) YC 原生
+- **B4｜要不要学什么／教什么／选什么专业**（6 篇）：[23](03_xinzhi/AI前沿认知和方法论/A16Z投资的AI学校·HAA七个信号.md) HAA、[30](03_xinzhi/AI前沿认知和方法论/中美高校·AI进课表与学位目录.md) 中美高校、[1](03_xinzhi/AI前沿认知和方法论/AI_shidai_shengcun.md) AI 时代生存、[2](03_xinzhi/AI前沿认知和方法论/MIT_NotebookLM.md) MIT 三问、[14](03_xinzhi/AI前沿认知和方法论/李飞飞·从ImageNet到世界模型.md) 李飞飞、[3](03_xinzhi/AI前沿认知和方法论/Anthropic.md) Anthropic
+- **B5｜要不要自己动手搭工具／系统**（5 篇）：[15](03_xinzhi/AI前沿认知和方法论/AllieMiller·一小时搭出AI第二大脑.md) Allie Miller、[38](03_xinzhi/AI前沿认知和方法论/超级猫不白说·掌握你的Agent决定权.md) Agent 决定权、[40](03_xinzhi/AI前沿认知和方法论/Mosseri·Instagram总裁未来的本金.md) Mosseri、[27](03_xinzhi/AI前沿认知和方法论/GreprCEO·AI会写代码但还不会跑系统.md) Grepr、[19](03_xinzhi/AI前沿认知和方法论/钛动科技·能自主经营关系的AI.md) 钛动
+- **B6｜要不要押赛道／做投资判断**（5 篇）：[18](03_xinzhi/AI前沿认知和方法论/Tibo·AI的瓶颈迁移.md) Tibo 瓶颈、[32](03_xinzhi/AI前沿认知和方法论/孙正义·对使用AI的思考与实践.md) 孙正义、[36](03_xinzhi/AI前沿认知和方法论/哈萨比斯·太懂技术反而错过机会.md) 哈萨比斯、[39](03_xinzhi/AI前沿认知和方法论/超级创新者·消失的十年.md) 消失的十年、[10](03_xinzhi/AI前沿认知和方法论/Tibo·交互的变革.md) Tibo 交互
+- **B7｜要不要守住最终决定权**（5 篇）：[12](03_xinzhi/AI前沿认知和方法论/吴恩达·AI重新给人定价.md) 吴恩达定价（认知卸载）、[34](03_xinzhi/AI前沿认知和方法论/PaulGraham×AmjadMasad·自驾驶公司.md) PG token、[16](03_xinzhi/AI前沿认知和方法论/AaronLevie·AI的价值在应用层.md) Aaron Levie（workslop）、[21](03_xinzhi/AI前沿认知和方法论/Canva·底层重构·把AI塞进业务之后.md) Canva（数据结构债务）、[8](03_xinzhi/AI前沿认知和方法论/Dario·AI重写工作的三层价值迁移.md) Dario（判断涨价）
+
+### 三、按「想借走的东西」找（5 组）
+
+- **C1｜一套可照做的流程（SOP）**（8 篇）：[2](03_xinzhi/AI前沿认知和方法论/MIT_NotebookLM.md) MIT 三问、[4](03_xinzhi/AI前沿认知和方法论/Palantir.md) Palantir 本体论、[15](03_xinzhi/AI前沿认知和方法论/AllieMiller·一小时搭出AI第二大脑.md) Allie Miller 三份文档、[37](03_xinzhi/AI前沿认知和方法论/Broccoli创始人·商机藏在漏接的电话里.md) Broccoli 走访访谈、[28](03_xinzhi/AI前沿认知和方法论/GregBrockman·野心的上限是创业者的天花板.md) Brockman 手工 3–5 遍、[35](03_xinzhi/AI前沿认知和方法论/Chaubard·博士创业十个习惯.md) Chaubard 人肉闭环、[13](03_xinzhi/AI前沿认知和方法论/吴恩达·瓶颈转移到哪里.md) 吴恩达重画流程、[26](03_xinzhi/AI前沿认知和方法论/Decagon·企业AI真正落地时买的不是模型.md) Decagon 玻璃箱
+- **C2｜一张可照抄的清单（Checklist）**（8 篇）：[7](03_xinzhi/AI前沿认知和方法论/YC_AI_yuansheng.md) YC 六卡、[23](03_xinzhi/AI前沿认知和方法论/A16Z投资的AI学校·HAA七个信号.md) HAA 七信号、[31](03_xinzhi/AI前沿认知和方法论/Chaubard·创业最大的两个陷阱.md) Chaubard 十戒、[40](03_xinzhi/AI前沿认知和方法论/Mosseri·Instagram总裁未来的本金.md) Mosseri 五本金、[1](03_xinzhi/AI前沿认知和方法论/AI_shidai_shengcun.md) AI 时代三支柱、[6](03_xinzhi/AI前沿认知和方法论/Hongshan_MAD.md) 红杉 MAD 三要素、[3](03_xinzhi/AI前沿认知和方法论/Anthropic.md) Anthropic 三核心、[30](03_xinzhi/AI前沿认知和方法论/中美高校·AI进课表与学位目录.md) 中美高校事实清单
+- **C3｜一句可记住的判词（One-liner）**（8 篇）：[12](03_xinzhi/AI前沿认知和方法论/吴恩达·AI重新给人定价.md) 判断涨价与认知卸载、[24](03_xinzhi/AI前沿认知和方法论/AndyJassy·成功的负债.md) 执行便宜判断昂贵、[10](03_xinzhi/AI前沿认知和方法论/Tibo·交互的变革.md) 护城河是脚手架、[5](03_xinzhi/AI前沿认知和方法论/Hongshan_jieguo.md) 今天的判断是明天的智能、[36](03_xinzhi/AI前沿认知和方法论/哈萨比斯·太懂技术反而错过机会.md) AI 越强判断越贵、[20](03_xinzhi/AI前沿认知和方法论/新的收费站·AI重新定价商业世界.md) 谁控制决策、[38](03_xinzhi/AI前沿认知和方法论/超级猫不白说·掌握你的Agent决定权.md) 守住最终决定权、[8](03_xinzhi/AI前沿认知和方法论/Dario·AI重写工作的三层价值迁移.md) 三层价值迁移
+- **C4｜一组可引用的数字（Proof）**（8 篇）：[22](03_xinzhi/AI前沿认知和方法论/AI时代·很多商业常识失效了.md) 12 美元对 7000 美元与 TAM 40 倍、[34](03_xinzhi/AI前沿认知和方法论/PaulGraham×AmjadMasad·自驾驶公司.md) token 按 ROI、[27](03_xinzhi/AI前沿认知和方法论/GreprCEO·AI会写代码但还不会跑系统.md) 生产代码 10–20 倍、[21](03_xinzhi/AI前沿认知和方法论/Canva·底层重构·把AI塞进业务之后.md) 成本压低约九成、[25](03_xinzhi/AI前沿认知和方法论/Kavak创始人篇·一年零增长换四倍.md) 一年零增长换四倍、[16](03_xinzhi/AI前沿认知和方法论/AaronLevie·AI的价值在应用层.md) 强 10–20 点、[19](03_xinzhi/AI前沿认知和方法论/钛动科技·能自主经营关系的AI.md) 应收账款四倍、[32](03_xinzhi/AI前沿认知和方法论/孙正义·对使用AI的思考与实践.md) 每天约三小时
+- **C5｜一个可套用的分析框架（Frame）**（8 篇）：[9](03_xinzhi/AI前沿认知和方法论/LindaHill·权力的迁移与AI时代的领导力.md) 权力迁移、[18](03_xinzhi/AI前沿认知和方法论/Tibo·AI的瓶颈迁移.md) 瓶颈迁移、[39](03_xinzhi/AI前沿认知和方法论/超级创新者·消失的十年.md) 三种时间压缩、[33](03_xinzhi/AI前沿认知和方法论/马蒂亚斯·未来企业需要什么样的人才.md) 五条人才变化、[11](03_xinzhi/AI前沿认知和方法论/JoshWoodward·全栈高手可能是个陷阱.md) Almost Possible 清单、[14](03_xinzhi/AI前沿认知和方法论/李飞飞·从ImageNet到世界模型.md) 世界模型与空间智能、[17](03_xinzhi/AI前沿认知和方法论/SalKhan·AI机会藏在最无聊的行业.md) 技术资产／业务资产、[29](03_xinzhi/AI前沿认知和方法论/AntonOsika·别做软件做生意.md) 从写代码到做生意
+
+### 四、按「企业所处的发展阶段」找（6 组）
+
+- **D1｜入场前：先把自己准备好**（6 篇）：[1](03_xinzhi/AI前沿认知和方法论/AI_shidai_shengcun.md) AI 时代生存指南、[2](03_xinzhi/AI前沿认知和方法论/MIT_NotebookLM.md) MIT 三问、[14](03_xinzhi/AI前沿认知和方法论/李飞飞·从ImageNet到世界模型.md) 李飞飞世界模型、[15](03_xinzhi/AI前沿认知和方法论/AllieMiller·一小时搭出AI第二大脑.md) Allie Miller 第二大脑、[23](03_xinzhi/AI前沿认知和方法论/A16Z投资的AI学校·HAA七个信号.md) HAA 七信号、[30](03_xinzhi/AI前沿认知和方法论/中美高校·AI进课表与学位目录.md) 中美高校事实清单
+- **D2｜念头与验证：找切口、验真伪**（7 篇）：[17](03_xinzhi/AI前沿认知和方法论/SalKhan·AI机会藏在最无聊的行业.md) Sal Khan 无聊行业、[22](03_xinzhi/AI前沿认知和方法论/AI时代·很多商业常识失效了.md) a16z 常识失效、[28](03_xinzhi/AI前沿认知和方法论/GregBrockman·野心的上限是创业者的天花板.md) Brockman 野心上限、[29](03_xinzhi/AI前沿认知和方法论/AntonOsika·别做软件做生意.md) Anton 从写代码到做生意、[31](03_xinzhi/AI前沿认知和方法论/Chaubard·创业最大的两个陷阱.md) Chaubard 两陷阱、[35](03_xinzhi/AI前沿认知和方法论/Chaubard·博士创业十个习惯.md) Chaubard 十戒、[37](03_xinzhi/AI前沿认知和方法论/Broccoli创始人·商机藏在漏接的电话里.md) Broccoli 漏接电话
+- **D3｜从 0 到 1：搭产品与第一批交付**（6 篇）：[3](03_xinzhi/AI前沿认知和方法论/Anthropic.md) Anthropic 多智能体、[7](03_xinzhi/AI前沿认知和方法论/YC_AI_yuansheng.md) YC 原生、[11](03_xinzhi/AI前沿认知和方法论/JoshWoodward·全栈高手可能是个陷阱.md) Josh Woodward 全栈陷阱、[19](03_xinzhi/AI前沿认知和方法论/钛动科技·能自主经营关系的AI.md) 钛动自主经营关系、[26](03_xinzhi/AI前沿认知和方法论/Decagon·企业AI真正落地时买的不是模型.md) Decagon 玻璃箱、[27](03_xinzhi/AI前沿认知和方法论/GreprCEO·AI会写代码但还不会跑系统.md) Grepr 会写不会跑
+- **D4｜跨过采用率：PMF 与增长**（6 篇）：[5](03_xinzhi/AI前沿认知和方法论/Hongshan_jieguo.md) 红杉 RaaS、[6](03_xinzhi/AI前沿认知和方法论/Hongshan_MAD.md) 红杉 MAD、[10](03_xinzhi/AI前沿认知和方法论/Tibo·交互的变革.md) Tibo 交互变革、[13](03_xinzhi/AI前沿认知和方法论/吴恩达·瓶颈转移到哪里.md) 吴恩达瓶颈转移、[16](03_xinzhi/AI前沿认知和方法论/AaronLevie·AI的价值在应用层.md) Aaron Levie 应用层、[25](03_xinzhi/AI前沿认知和方法论/Kavak创始人篇·一年零增长换四倍.md) Kavak 零增长换四倍
+- **D5｜规模化：流程、数据、组织与成本**（7 篇）：[4](03_xinzhi/AI前沿认知和方法论/Palantir.md) Palantir 本体论、[9](03_xinzhi/AI前沿认知和方法论/LindaHill·权力的迁移与AI时代的领导力.md) Linda Hill 权力迁移、[21](03_xinzhi/AI前沿认知和方法论/Canva·底层重构·把AI塞进业务之后.md) Canva 数据结构债务、[32](03_xinzhi/AI前沿认知和方法论/孙正义·对使用AI的思考与实践.md) 孙正义每天三小时、[33](03_xinzhi/AI前沿认知和方法论/马蒂亚斯·未来企业需要什么样的人才.md) 马蒂亚斯人才变化、[34](03_xinzhi/AI前沿认知和方法论/PaulGraham×AmjadMasad·自驾驶公司.md) PG token 按 ROI、[40](03_xinzhi/AI前沿认知和方法论/Mosseri·Instagram总裁未来的本金.md) Mosseri 五种本金
+- **D6｜成熟与再出发：守判断、避过时、看长周期**（8 篇）：[8](03_xinzhi/AI前沿认知和方法论/Dario·AI重写工作的三层价值迁移.md) Dario 三层价值迁移、[12](03_xinzhi/AI前沿认知和方法论/吴恩达·AI重新给人定价.md) 吴恩达定价与认知卸载、[18](03_xinzhi/AI前沿认知和方法论/Tibo·AI的瓶颈迁移.md) Tibo 瓶颈搬家、[20](03_xinzhi/AI前沿认知和方法论/新的收费站·AI重新定价商业世界.md) 新的收费站、[24](03_xinzhi/AI前沿认知和方法论/AndyJassy·成功的负债.md) 贾西成功变负债、[36](03_xinzhi/AI前沿认知和方法论/哈萨比斯·太懂技术反而错过机会.md) 哈萨比斯技术领先陷阱、[38](03_xinzhi/AI前沿认知和方法论/超级猫不白说·掌握你的Agent决定权.md) 掌握 Agent 决定权、[39](03_xinzhi/AI前沿认知和方法论/超级创新者·消失的十年.md) 消失的十年
+
+> 阶段不按融资轮次、人数或行业切，而是看组织现在要解哪一类题；同一家公司换阶段会重读不同组。
+
+---
+
 ## 📖 AI 前沿认知导读
 
 AI 内容排山倒海：模型月月换代，访谈一天几场，观点转眼就旧。这一册收 39 场公开分享与 1 篇资料特辑（共 40 篇），只为让读者几分钟看清两件事——台上是谁、把自己那一行改成了什么样；台下谁最该读、能拿走什么。
