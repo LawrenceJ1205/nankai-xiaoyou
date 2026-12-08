@@ -142,6 +142,10 @@
       - [Mosseri（Instagram 总裁）：未来的本金](03_xinzhi/AI前沿认知和方法论/Mosseri·Instagram总裁未来的本金.md)
       - [YC 合伙人：堵点迁徙](03_xinzhi/AI前沿认知和方法论/堵点迁徙.md)
       - [需求的幻觉：声音最大的客户常是最错的客户 🆕](03_xinzhi/AI前沿认知和方法论/需求的幻觉.md)
+    - [🔎 FDE打破砂锅纹到底](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/README.md) 🆕
+      - [1 · Palantir Ontology 与传统咨询的核心区别](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/PalantirOntology·与传统咨询的核心区别.md)
+      - [2 · 麦肯锡和BCG如何山寨Palantir](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/麦肯锡BCG·如何山寨Palantir.md)
+      - [3 · 中国FDE实践的现状](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/中国FDE实践的现状.md)
     - [🧩 AI 前沿认知推演案例 🆕](03_xinzhi/AI前沿认知推演案例/README.md)
       - [第 1 篇 · 街道解难：天津和平区街道排忧解难小程序](03_xinzhi/AI前沿认知推演案例/街道解难·天津和平区街道排忧解难小程序工作流.md)
       - [第 2 篇 · 行业推演：会计与律师遇上 AI 智能体（预判式）](03_xinzhi/AI前沿认知推演案例/行业推演·会计与律师遇上AI智能体.md)
