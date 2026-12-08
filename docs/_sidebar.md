@@ -146,6 +146,7 @@
       - [1 · Palantir Ontology 与传统咨询的核心区别](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/PalantirOntology·与传统咨询的核心区别.md)
       - [2 · 麦肯锡和BCG如何山寨Palantir](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/麦肯锡BCG·如何山寨Palantir.md)
       - [3 · 中国FDE实践的现状](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/中国FDE实践的现状.md)
+      - [4 · Palantir如何构建自己的FDE团队](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/Palantir如何构建自己的FDE团队.md) 🆕
     - [🧩 AI 前沿认知推演案例 🆕](03_xinzhi/AI前沿认知推演案例/README.md)
       - [第 1 篇 · 街道解难：天津和平区街道排忧解难小程序](03_xinzhi/AI前沿认知推演案例/街道解难·天津和平区街道排忧解难小程序工作流.md)
       - [第 2 篇 · 行业推演：会计与律师遇上 AI 智能体（预判式）](03_xinzhi/AI前沿认知推演案例/行业推演·会计与律师遇上AI智能体.md)
