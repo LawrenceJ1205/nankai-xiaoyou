@@ -21,8 +21,8 @@
   <style>
     /* 南开紫（青莲紫）——南开校色，用于「七大主力板块」等标识 */
     .nk-purple, strong.nk-purple, .sidebar strong.nk-purple, .markdown-section strong.nk-purple { color: #7E0C6E !important; }
-    /* 左侧导读条最上端的站名「南开小友」——字号不动，加粗 + 南开紫 */
-    .sidebar > h1.app-name, .sidebar > h1.app-name > a.app-name-link { font-weight: 700 !important; color: #7E0C6E !important; }
+    /* 侧栏顶端标识：改用「小友」宠物形象图，隐藏 docsify 自动生成的文字站名（含 NKU · 加油驿站 副标） */
+    .sidebar > h1.app-name { display: none !important; }
     /* 左侧导读条「文件夹」层级强化：子级缩进＋竖向导引线；可点击的文件夹标题＝南开紫加粗 */
     .sidebar ul li ul { margin-left: 6px !important; padding-left: 10px !important; border-left: 1px solid rgba(126,12,110,.18); }
     .sidebar ul li:has(> ul) > a { font-weight: 600; color: #7E0C6E; }
@@ -33,9 +33,9 @@
        不用 margin 做间距——插件的代理点击会把 margin 落点算到父级文件夹上，点空白即折叠整组 */
     .sidebar-nav li:has(> .nk-gap) { cursor: default; height: 22px; }
     .sidebar-nav li:has(> .nk-gap)::before { display: none; }
-    /* 侧栏顶部 · 107 周年校庆图案：紫色校徽＋双橄榄枝托举＋一行紫字（_sidebar.md 顶部 .nk-anniv） */
-    .sidebar .nk-anniv { margin: 2px 0 0; text-align: center; }
-    .sidebar .nk-anniv svg { display: block; width: 100%; max-width: 216px; height: auto; margin: 0 auto; }
+    /* 侧栏顶部 · 小友形象（_sidebar.md 顶部 .nk-mascot）：居中；比原校徽略高，下留呼吸 */
+    .sidebar .nk-mascot { margin: 0 auto 10px; text-align: center; }
+    .sidebar .nk-mascot img { display: block; width: 100%; max-width: 236px; height: auto; margin: 0 auto; }
     .sidebar-nav > ul { margin-top: 6px !important; }
     /* 全文搜索框（vendor/docsify-search.js）：聚焦态用南开紫 */
     .search input:focus { box-shadow: 0 0 5px #7E0C6E !important; border: 1px solid #7E0C6E !important; }
@@ -214,7 +214,7 @@
      * ⚠️ 本值必须与 index.html 中的 BUILD 一致 —— 发布前跑 check_build_sync.py。
      */
     (function () {
-      var BUILD = 'v2.5.229';
+      var BUILD = 'v2.5.230';
       // 搜索索引按 BUILD 换命名空间（校友版独立前缀，与内部版互不覆盖）
       window.$docsify.search.namespace = 'nk-alumni-' + BUILD;
       var rawOpen = XMLHttpRequest.prototype.open;
