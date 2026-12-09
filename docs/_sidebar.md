@@ -12,6 +12,7 @@
 - <span class="nk-gap"></span>
 - **📚 南开小友**
   - [🧭 小友导引 · 首页](README.md)
+  - [🪪 身份与入口说明（零账号 · 自报分流）](身份与入口说明.md) 🆕
 
 - <span class="nk-gap"></span>
 - <strong class="nk-purple">🌟 七大主力板块</strong>
@@ -55,6 +56,7 @@
   - <span class="nk-gap"></span>
   - **🔍 我的南开家园** 🆕
     - [板块首页](02_jiayuan/README.md)
+    - [🪪 脱敏名片模板](02_jiayuan/脱敏名片模板.md) 🆕
     - **✍️ 我的南开故事**
       - [李力 · 南开往事（86 金融）](02_jiayuan/gongshe/seed_李力_南开往事.md)
       - [👉 提交 500 字故事（金数据表单）](https://twpitpbt.jsjform.com/f/yPYC7g)
@@ -266,6 +268,8 @@
   - <span class="nk-gap"></span>
   - **💼 允能南开人（关照在校生与新近毕业的校友）**
     - [板块首页](07_yunneng/README.md)
+    - [🏢 企业岗位对照表（框架 · 待 HR 填报）](07_yunneng/企业岗位对照表.md) 🆕
+    - [🏷️ 静态标签索引（按赛道/阶段）](07_yunneng/静态标签索引.md) 🆕
     - **🧭 新开吧（聊吧 · 在校生提问、学长带路）**🆕
       - [🏠 新开吧首页](07_yunneng/xinkaiba/README.md)
       - [🎓 小鹅通专题 · 如何应对走入社会的挑战](07_yunneng/xinkaiba/小鹅通专题·如何应对走入社会的挑战.md)
