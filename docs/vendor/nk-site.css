@@ -253,6 +253,10 @@ html,body{
   .markdown-section h1{font-size:28px!important}
   .markdown-section h2{font-size:21px!important}
   .sidebar-toggle{width:auto}
+  /* docsify-sidebar-collapse 插件会在窄屏注入透明 .sidebar-pin（40×40）盖住原生汉堡按钮，
+     且其内联 transform 与 docsify 的 body.close 机制冲突，导致点三条横线侧栏出不来。
+     隐藏它，把点击还给原生 .sidebar-toggle（已实测开合正常）。 */
+  .sidebar-pin{display:none!important}
 }
 
 /* ——— 掌门人创业故事页专用：校友名字紫色加粗、正文加粗回归墨色 ———
