@@ -12,6 +12,7 @@
 - <span class="nk-gap"></span>
 - **📚 南开小友**
   - [🧭 小友导引 · 首页](README.md)
+  - [📅 今日更新](今日更新.md) 🆕
   - [🪪 身份与入口说明（零账号 · 自报分流）](身份与入口说明.md) 🆕
 
 - <span class="nk-gap"></span>
