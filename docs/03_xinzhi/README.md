@@ -14,7 +14,7 @@
 
 | # | 板块 | 内容 |
 |---|---|---|
-| 1 | 🧠 **AI 时代认知前沿** | 哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克核心建议、**Dario Amodei：AI 重写工作的三层价值迁移**、**Linda Hill（哈佛商学院教授）：权力的迁移（Wayfinding 与微型 CEO）**、MIT 学习法、Anthropic 多智能体、Palantir 方法论、红杉 MAD 框架、YC AI 原生公司、**Tibo（OpenAI）：交互的变革**、**Josh Woodward（Google Labs）：全栈高手可能是个「陷阱」**、**吴恩达：AI 正在重新给人的能力定价**、**吴恩达：当写代码快 100 倍，瓶颈会转移到哪里**、**李飞飞：从 ImageNet 到世界模型**、**Allie K. Miller：一小时搭出 AI 第二大脑**、**Aaron Levie（Box）：AI 的价值在应用层**、**Sal Khan（可汗学院）：AI 最大的机会，藏在最无聊的行业**、**Tibo（OpenAI）：AI 的瓶颈在搬家**、**Garry Tan（YC）：掌握你的 Agent 决定权**、**YC 合伙人·堵点迁徙**、**需求的幻觉**（[🤖 专辑首页](03_xinzhi/AI前沿认知和方法论/README.md)） |
+| 1 | 🧠 **AI 时代认知前沿** | 哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克核心建议、**Dario Amodei：AI 重写工作的三层价值迁移**、**Linda Hill（哈佛商学院教授）：权力的迁移（Wayfinding 与微型 CEO）**、MIT 学习法、Anthropic 多智能体、Palantir 方法论、红杉 MAD 框架、YC AI 原生公司、**Tibo（OpenAI）：交互的变革**、**Josh Woodward（Google Labs）：全栈高手可能是个「陷阱」**、**吴恩达：AI 正在重新给人的能力定价**、**吴恩达：当写代码快 100 倍，瓶颈会转移到哪里**、**李飞飞：从 ImageNet 到世界模型**、**Allie K. Miller：一小时搭出 AI 第二大脑**、**Aaron Levie（Box）：AI 的价值在应用层**、**Sal Khan（可汗学院）：AI 最大的机会，藏在最无聊的行业**、**Tibo（OpenAI）：AI 的瓶颈在搬家**、**Garry Tan（YC）：掌握你的 Agent 决定权**、**YC 合伙人·堵点迁徙**、**需求的幻觉**、**废稿比终稿更值钱**（[🤖 专辑首页](03_xinzhi/AI前沿认知和方法论/README.md)） |
 | 2 | 🛠️ **AI 工具技能** | Cloud Code / Hermes Agent / Obsidian 等工具教程，另有 Codex 直播带货 3 天自学计划与 [DeepSeek Harness vs. WorkBuddy](03_xinzhi/AI技能培训课/DeepSeekHarness·vs·WorkBuddy.md) |
 | 3 | 🎓 **公开课候选导师池** | 校内学者（赵新、李文宇等）+ 校友实践者 + 海外专家（[点击进入](03_xinzhi/公开课导师候选池·新知小讲堂.md)） |
 | 4 | 💬 **淘知精选 10 问** | 每期课程配套 10 问思辨（淘知吧出品）|
@@ -83,6 +83,7 @@
 | Aaron Levie（Box） · AI 的价值在应用层 | 应用层 vs 模型层 / Token 补贴是暂时的 / workslop / 聊天框 vs 后台流程 | [→](03_xinzhi/AI前沿认知和方法论/AaronLevie·AI的价值在应用层.md) |
 | Sal Khan（可汗学院） · AI 最大的机会，藏在最无聊的行业 | 去别人不愿去的地方 / 一天 3000 美金的算力账 / 从「千万别做错」到「多试几次」/ 岗位城墙坍塌 | [→](03_xinzhi/AI前沿认知和方法论/SalKhan·AI机会藏在最无聊的行业.md) |
 | Tibo（OpenAI） · AI 的瓶颈在搬家 | 使用差大过信息差 / 电脑成为 Agent 的物理瓶颈 / 速度改变工作形态 / 收敛为个人 AGI / 递归自我改进从「模型优化工厂」开始 | [→](03_xinzhi/AI前沿认知和方法论/Tibo·AI的瓶颈迁移.md) |
+| 废稿比终稿更值钱 · Melvin Johnson（Google DeepMind） | 终稿给结果废稿给判断 / 成果—行动—判断三层 / 决策轨迹 / 经验资产化 | [→](03_xinzhi/AI前沿认知和方法论/废稿比终稿更值钱.md) |
 | Andy Jassy（亚马逊 CEO） · 成功的负债 | 四场重构（组织/产品/软件/价值）· 可调用可授权可验证可恢复 · 推理成本还高一个数量级 · 执行便宜判断昂贵 | [→](03_xinzhi/AI前沿认知和方法论/AndyJassy·成功的负债.md) |
 | Kavak 创始人篇 · 一年零增长换四倍 | copilot 采用率近零 · 让 agent 直接对结果负责 · 一年 go flat 换约四倍 · 摩擦即语料 | [→](03_xinzhi/AI前沿认知和方法论/Kavak创始人篇·一年零增长换四倍.md) |
 | Decagon · 企业 AI 真正落地时买的不是模型 | 90% 推理迁开源是性能故事 · agent＝业务流程执行器 · 玻璃箱 vs 黑箱 · FDE 是桥不是家 | [→](03_xinzhi/AI前沿认知和方法论/Decagon·企业AI真正落地时买的不是模型.md) |
