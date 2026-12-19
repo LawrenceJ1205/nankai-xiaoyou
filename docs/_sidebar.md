@@ -168,8 +168,8 @@
       - [第 6 篇 · 推演：Palantir Ontology 的两个应用场景](03_xinzhi/AI前沿认知推演案例/推演·Palantir-Ontology的两个应用场景.md)
       - [第 7 篇 · 真实案例：Palantir Ontology 应用案例（2）· Tyson 与 NVIDIA](03_xinzhi/AI前沿认知推演案例/推演·Palantir-Ontology应用案例2·Tyson与NVIDIA.md)
       - [第 8 篇 · 真实案例：Palantir Ontology 应用案例（3）· Coles 与 Lowe's](03_xinzhi/AI前沿认知推演案例/案例·Palantir-Ontology应用案例3·Coles与Lowes.md)
-      - [第 9 篇 · 求职推演·文科：历史系把考据做成 AI 交付](03_xinzhi/AI前沿认知推演案例/求职推演·文科·历史系毕业生把考据做成AI交付.md) 🆕
-      - [第 10 篇 · 求职推演·理科：化学系把实验做成 AI 交付](03_xinzhi/AI前沿认知推演案例/求职推演·理科·化学系毕业生把实验做成AI交付.md) 🆕
+      - [第 9 篇 · 求职推演·文科：三天驻场，把考据做成 AI 交付](03_xinzhi/AI前沿认知推演案例/求职推演·文科·历史系毕业生把考据做成AI交付.md) 🆕
+      - [第 10 篇 · 求职推演·理科：三天驻场，把实验做成 AI 交付](03_xinzhi/AI前沿认知推演案例/求职推演·理科·化学系毕业生把实验做成AI交付.md) 🆕
     - [🧭 AI Agent 使用最佳实践 🆕](03_xinzhi/AI_Agent使用最佳实践/README.md)
       - [OpenAI 内部怎么用 AI：Codex 负责人 Tibo 访谈](03_xinzhi/AI_Agent使用最佳实践/OpenAI内部怎么用AI·Tibo访谈.md)
       - [Anthropic 内部怎么用 AI：当 AI 开始建造自己](03_xinzhi/AI_Agent使用最佳实践/Anthropic内部怎么用AI·当AI开始建造自己.md)
