@@ -265,8 +265,9 @@
     - [🏢 一人公司 · 2 篇](04_chuangye/一人公司/README.md) 🆕
       - [一人公司应该是谁的选择](04_chuangye/一人公司/一人公司应该是谁的选择.md)
       - [Dan Koe 一人公司的内核](04_chuangye/一人公司/DanKoe·一人公司的内核.md)
-    - [**🌏 <strong class="nk-purple">中国元素出海</strong> · 1 篇**](04_chuangye/中国元素出海/README.md) 🆕
-      - [喜茶落后纽约做对了什么](04_chuangye/中国元素出海/喜茶落后纽约做对了什么.md)
+    - [**🌏 <strong class="nk-purple">亚洲元素出海</strong> · 2 篇**](04_chuangye/亚洲元素出海/README.md) 🆕
+      - [喜茶落后纽约做对了什么](04_chuangye/亚洲元素出海/喜茶落后纽约做对了什么.md)
+      - [三个亚洲品牌落地美国的故事](04_chuangye/亚洲元素出海/三个亚洲品牌落地美国的故事.md)
     - **🛒 带货 创业须知**
       - [📁 专辑首页 · 7 篇](04_chuangye/带货/README.md)
       - [直播带货全链路闭环：从选品到售后复购](04_chuangye/带货/直播带货全链路闭环·从选品到售后复购.md)
