@@ -34,6 +34,30 @@
 <body>
   <div id="app"></div>
   <script>
+    /**
+     * Word / 微信 / 邮件等会把 URL 里 # 后面的内容截掉，导致 docsify 的
+     * #/路径 深链退化成首页。这里允许用 ?to=短码 代替 #/路径，
+     * 在 docsify 初始化前重定向为真正的 hash 路由；并兼容 Word 把 &
+     * 转义成 &amp; 的情况（参数名变成 amp;to）。
+     */
+    (function () {
+      var m = location.search.match(/[?&](?:amp;)?to=([^&]+)/);
+      if (!m || location.hash) return;
+      var key = decodeURIComponent(m[1]);
+      var map = {
+        'xicha': '04_chuangye/亚洲元素出海/喜茶落后纽约做对了什么',
+        'brands3': '04_chuangye/亚洲元素出海/三个亚洲品牌落地美国的故事',
+        'confucius': '04_chuangye/亚洲元素出海/孔子学院vs塞万提斯学院和法盟·论文化落地异国他乡',
+        'lanzhou': '04_chuangye/亚洲元素出海/周延·兰州拉面在欧洲',
+        'dingtaifeng': '04_chuangye/亚洲元素出海/鼎泰丰vs新西兰粤式早茶·出海餐饮模式对比',
+        '8cases': '04_chuangye/亚洲元素出海/中国文化元素出海8案例'
+      };
+      var p = map[key] || key;
+      var sc = (location.search.match(/[?&](?:amp;)?sharecode=([^&]+)/) || [])[1] || '';
+      location.replace(location.pathname + '?sharecode=' + encodeURIComponent(sc) + '#/' + encodeURI(p));
+    })();
+  </script>
+  <script>
     window.$docsify = {
       name: '南开小友',
       loadSidebar: true,
