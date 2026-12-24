@@ -153,6 +153,7 @@
     - [流程代差：AI 不是海啸，是洗牌 🆕](03_xinzhi/AI前沿认知和方法论/流程代差.md)
     - [Altman谈预测未来：未来的半径在收缩 🆕](03_xinzhi/AI前沿认知和方法论/Altman谈预测未来.md)
     - [AI让产品优势季度清零：两周抄走功能，十年磨出真供给 🆕](03_xinzhi/AI前沿认知和方法论/AI让产品优势季度清零.md)
+    - [智商只是配料：Dario Amodei 访谈与三段千问评论 🆕](03_xinzhi/AI前沿认知和方法论/智商只是配料·DarioAmodei访谈.md)
     - [🔎 FDE打破砂锅纹到底](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/README.md) 🆕
       - [1 · Palantir Ontology 与传统咨询的核心区别](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/PalantirOntology·与传统咨询的核心区别.md)
       - [2 · 麦肯锡和BCG如何山寨Palantir](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/麦肯锡BCG·如何山寨Palantir.md)
