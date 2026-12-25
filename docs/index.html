@@ -51,6 +51,7 @@
         'lanzhou': '04_chuangye/亚洲元素出海/周延·兰州拉面在欧洲',
         'dingtaifeng': '04_chuangye/亚洲元素出海/鼎泰丰vs新西兰粤式早茶·出海餐饮模式对比',
         '8cases': '04_chuangye/亚洲元素出海/中国文化元素出海8案例'
+        ,'waiyu': '07_yunneng/危与机/外语学院大二·AI时代的危与机与就业创业路径设计'
       };
       var p = map[key] || key;
       var sc = (location.search.match(/[?&](?:amp;)?sharecode=([^&]+)/) || [])[1] || '';
@@ -82,7 +83,7 @@
      *       全新的地址，缓存自然失效。（托管层会忽略这个参数，不影响取文件）
      */
     (function () {
-      var BUILD = 'v2.5.260';
+      var BUILD = 'v2.5.261';
       // 搜索索引按 BUILD 换命名空间：每次发布自动重建索引，旧索引由插件顺带清理
       window.$docsify.search.namespace = 'nk-' + BUILD;
       var rawOpen = XMLHttpRequest.prototype.open;
