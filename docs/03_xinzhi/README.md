@@ -14,7 +14,7 @@
 
 | # | 板块 | 内容 |
 |---|---|---|
-| 1 | 🧠 **AI 时代认知前沿** | 哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克核心建议、**Dario Amodei：AI 重写工作的三层价值迁移**、**Linda Hill（哈佛商学院教授）：权力的迁移（Wayfinding 与微型 CEO）**、MIT 学习法、Anthropic 多智能体、Palantir 方法论、红杉 MAD 框架、YC AI 原生公司、**Tibo（OpenAI）：交互的变革**、**Josh Woodward（Google Labs）：全栈高手可能是个「陷阱」**、**吴恩达：AI 正在重新给人的能力定价**、**吴恩达：当写代码快 100 倍，瓶颈会转移到哪里**、**李飞飞：从 ImageNet 到世界模型**、**Allie K. Miller：一小时搭出 AI 第二大脑**、**Aaron Levie（Box）：AI 的价值在应用层**、**Sal Khan（可汗学院）：AI 最大的机会，藏在最无聊的行业**、**Tibo（OpenAI）：AI 的瓶颈在搬家**、**Garry Tan（YC）：掌握你的 Agent 决定权**、**YC 合伙人·堵点迁徙**、**需求的幻觉**、**废稿比终稿更值钱**（[🤖 专辑首页](03_xinzhi/AI前沿认知和方法论/README.md)） |
+| 1 | 🧠 **AI 时代认知前沿** | 哈萨比斯 / 奥特曼 / 李飞飞 / 辛顿 / 马斯克核心建议、**Dario Amodei：AI 重写工作的三层价值迁移**、**Linda Hill（哈佛商学院教授）：权力的迁移（Wayfinding 与微型 CEO）**、MIT 学习法、Anthropic 多智能体、Palantir 方法论、红杉 MAD 框架、YC AI 原生公司、**Tibo（OpenAI）：交互的变革**、**Josh Woodward（Google Labs）：全栈高手可能是个「陷阱」**、**吴恩达：AI 正在重新给人的能力定价**、**吴恩达：当写代码快 100 倍，瓶颈会转移到哪里**、**李飞飞：从 ImageNet 到世界模型**、**Allie K. Miller：一小时搭出 AI 第二大脑**、**Aaron Levie（Box）：AI 的价值在应用层**、**Sal Khan（可汗学院）：AI 最大的机会，藏在最无聊的行业**、**可汗学院掌门人的账与建议：120 万美元算力与三道硬坑**、**Tibo（OpenAI）：AI 的瓶颈在搬家**、**Garry Tan（YC）：掌握你的 Agent 决定权**、**YC 合伙人·堵点迁徙**、**需求的幻觉**、**废稿比终稿更值钱**（[🤖 专辑首页](03_xinzhi/AI前沿认知和方法论/README.md)） |
 | 2 | 🛠️ **AI 工具技能** | Cloud Code / Hermes Agent / Obsidian 等工具教程，另有 Codex 直播带货 3 天自学计划与 [DeepSeek Harness vs. WorkBuddy](03_xinzhi/AI技能培训课/DeepSeekHarness·vs·WorkBuddy.md) |
 | 3 | 🎓 **公开课候选导师池** | 校内学者（赵新、李文宇等）+ 校友实践者 + 海外专家（[点击进入](03_xinzhi/公开课导师候选池·新知小讲堂.md)） |
 | 4 | 💬 **淘知精选 10 问** | 每期课程配套 10 问思辨（淘知吧出品）|
@@ -92,6 +92,7 @@
 | Garry Tan（YC） · 掌握你的 Agent 决定权 | 个人 AI 成操作系统 · Stray Light 公司大脑 · 五个国王 · 能力民主化入口寡头化 · 最终决定权 | [→](03_xinzhi/AI前沿认知和方法论/超级猫不白说·掌握你的Agent决定权.md) |
 | YC 合伙人 · 堵点迁徙 | 代码拓宽后堵点搬家 · 原子／结果／判断／数据四层 · 从比特到原子 · 经验重新变成地图 | [→](03_xinzhi/AI前沿认知和方法论/堵点迁徙.md) |
 | 需求的幻觉 · Solve Intelligence | 声音最大≠最值得服务 · 价值承接能力 · 能力依附／扩张 · 长反馈行业 | [→](03_xinzhi/AI前沿认知和方法论/需求的幻觉.md) |
+| 可汗学院掌门人的账与建议 · Sal Khan | 120 万美元算力账 · 研发提速 50%~100% · 护城河防抄不防替 · 有人的空白 · 三道硬坑（含两段千问评论） | [→](03_xinzhi/AI前沿认知和方法论/可汗学院掌门人的账与建议.md) |
 | 🎓 **生物制药行业 FDE 岗位 · 一周培训** | 五天五份可检查交付物 · 三条制药版不漂移约束 | [→](03_xinzhi/AI技能培训课/生物制药FDE岗位一周培训.md) |
 | 🎓 **Grok Bot 跨境电商 3 天自学指南** | 三天三份可检查交付物 · 贯穿三天的省钱自查与停止规则 | [→](03_xinzhi/AI技能培训课/GrokBot·跨境电商3天自学指南.md) |
 | 🛠️ Cloud Code 教程 | AI 技能培训课 #1 | [→](03_xinzhi/AI技能培训课/Cloud_Code.md) |
