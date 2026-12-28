@@ -155,6 +155,7 @@
     - [AI让产品优势季度清零：两周抄走功能，十年磨出真供给 🆕](03_xinzhi/AI前沿认知和方法论/AI让产品优势季度清零.md)
     - [智商只是配料：Dario Amodei 访谈与三段千问评论 🆕](03_xinzhi/AI前沿认知和方法论/智商只是配料·DarioAmodei访谈.md)
     - [可汗学院掌门人的账与建议：120 万美元算力、最无聊的行业与三道硬坑 🆕](03_xinzhi/AI前沿认知和方法论/可汗学院掌门人的账与建议.md)
+    - [传统生意 + AI 的机会与坑：YC 的 AI 原生服务账本、四把筛子与两道鬼门关 🆕](03_xinzhi/AI前沿认知和方法论/传统生意+AI的机会与坑.md)
     - [🔎 FDE打破砂锅纹到底](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/README.md) 🆕
       - [1 · Palantir Ontology 与传统咨询的核心区别](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/PalantirOntology·与传统咨询的核心区别.md)
       - [2 · 麦肯锡和BCG如何山寨Palantir](03_xinzhi/AI前沿认知和方法论/FDE打破砂锅纹到底/麦肯锡BCG·如何山寨Palantir.md)
